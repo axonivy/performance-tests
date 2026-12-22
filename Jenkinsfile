@@ -37,6 +37,8 @@ pipeline {
           prepareIvyContainer('12.0.0')
           prepareIvyContainer('12.0.x')
           prepareIvyContainer('12.0.n')
+          prepareIvyContainer('14.0.0')
+          prepareIvyContainer('14.0.x')
           prepareIvyContainer('14.0.n')
           prepareIvyContainer('dev')
         }
@@ -51,11 +53,13 @@ pipeline {
           // frequently updated:
           runPerformanceTests('dev')
           runPerformanceTests('14.0.n')
+          runPerformanceTests('14.0.x')
           runPerformanceTests('12.0.n')
           runPerformanceTests('12.0.x')
 
           // static releases
           runPerformanceTests('12.0.0')
+          runPerformanceTests('14.0.0')
         }
       }
     }
