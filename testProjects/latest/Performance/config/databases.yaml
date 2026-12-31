@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=https://json-schema.axonivy.com/15.1-dev/config/databases.json
 Databases:
   SystemDatabase:
-    Url: jdbc:hsqldb:mem:AxonIvySystemDatabase
-    Driver: org.hsqldb.jdbcDriver
+    Url: jdbc:h2:mem:AxonIvySystemDatabase
+    Driver: org.h2.Driver
